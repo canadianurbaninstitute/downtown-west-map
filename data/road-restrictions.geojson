@@ -4,20 +4,20 @@
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Toronto Hydro",
-        "Contractor": "Entera Utility Contractors",
-        "PermitType": "Toronto Hydro",
-        "Description": "Toronto-TMC: Connection of Temp Service at 263 Adelaide ST W",
+        "WorkEventType": "Toronto Water",
+        "Contractor": "OJCR Construction LTD",
+        "PermitType": "Toronto Water",
+        "Description": "Toronto-TMC: Sewer Rehabilitation",
         "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "11/9/2026, 2:00:00 PM",
-        "EndTime": "1/1/2027, 9:00:00 PM"
+        "maxImpact": "Low",
+        "StartTime": "11/16/2026, 12:00:00 PM",
+        "EndTime": "12/19/2026, 12:00:00 AM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39019,
-          43.64787
+          -79.40085,
+          43.64293
         ]
       }
     },
@@ -31,7 +31,7 @@
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
         "StartTime": "12/3/2026, 2:00:00 PM",
-        "EndTime": "12/17/2026, 9:00:00 PM"
+        "EndTime": "12/23/2026, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
@@ -44,60 +44,20 @@
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Telecommunications",
-        "Contractor": "TELECON",
-        "PermitType": "Telecommunications",
-        "Description": "Toronto-TMC: INSTALLING NEW CABLE ON EXISTING BELL CONDUIT AND CLEARING BLOCKAGES",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "Low",
-        "StartTime": "12/9/2026, 2:00:00 PM",
-        "EndTime": "12/23/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.39677,
-          43.64357
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Toronto Hydro",
-        "Contractor": "Entera Utility Contractors",
-        "PermitType": "Toronto Hydro",
-        "Description": "Toronto-TMC: Crew to pull cable from vault rooms CC4496 to CO-VBU.",
+        "WorkEventType": "Long term construction staging",
+        "Contractor": "CCSL",
+        "PermitType": "Long term construction staging",
+        "Description": "Toronto-TMC: Construction of two commercial hotel towers",
         "Type": "CONSTRUCTION",
         "maxImpact": "High",
-        "StartTime": "11/23/2026, 2:00:00 PM",
-        "EndTime": "12/17/2026, 8:00:00 PM"
+        "StartTime": "12/1/2026, 12:00:00 PM",
+        "EndTime": "12/31/2026, 10:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39527,
-          43.6468
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Toronto Hydro",
-        "Contractor": "Entera Utility Contractors",
-        "PermitType": "Toronto Hydro",
-        "Description": "Toronto-TMC: Crew to pull cable from vault rooms CC4496 to CO-VBU.",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "11/23/2026, 2:00:00 PM",
-        "EndTime": "12/17/2026, 8:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.39451,
-          43.64696
+          -79.39785,
+          43.64763
         ]
       }
     },
@@ -111,7 +71,7 @@
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
         "StartTime": "11/18/2026, 12:00:00 PM",
-        "EndTime": "12/31/2026, 10:00:00 PM"
+        "EndTime": "3/31/2027, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
@@ -130,14 +90,14 @@
         "Description": "Toronto-TMC: - The project is Underground Civil Infrastructure project. The project includes Installing ducts and one new cable chamber. - The project will be executed by Entera Utility Contractors under the contract with Toronto Hydro. Cut permit and MX No Conflict Letter have been received. - Location is Wellington St W and Portland St. - Construction notices has been delivered. Residents and businesses are aware of our existence on the site. This is just 1 and a half week of extension to Tor-RD1H2026-704. We are only doing sod restorations. No trench.",
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
-        "StartTime": "11/24/2026, 12:00:00 PM",
+        "StartTime": "11/5/2026, 12:00:00 PM",
         "EndTime": "12/23/2026, 9:30:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39922,
-          43.64307
+          -79.39948,
+          43.64301
         ]
       }
     },
@@ -170,54 +130,94 @@
         "Description": "Toronto-TMC: - The project is Underground Civil Infrastructure project. The project includes Installing ducts and one new cable chamber. - The project will be executed by Entera Utility Contractors under the contract with Toronto Hydro. Cut permit and MX No Conflict Letter have been received. - Location is Wellington St W and Portland St. - Construction notices has been delivered. Residents and businesses are aware of our existence on the site. This is just 1 and a half week of extension to Tor-RD1H2026-704. We are only doing sod restorations. No trench.",
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
-        "StartTime": "11/5/2026, 12:00:00 PM",
+        "StartTime": "11/24/2026, 12:00:00 PM",
         "EndTime": "12/23/2026, 9:30:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39948,
-          43.64301
+          -79.39922,
+          43.64307
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Toronto Water",
-        "Contractor": "OJCR Construction LTD",
-        "PermitType": "Toronto Water",
-        "Description": "Toronto-TMC: Sewer Rehabilitation",
+        "WorkEventType": "Telecommunications",
+        "Contractor": "TELECON",
+        "PermitType": "Telecommunications",
+        "Description": "Toronto-TMC: INSTALLING NEW CABLE ON EXISTING BELL CONDUIT AND CLEARING BLOCKAGES",
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
-        "StartTime": "11/16/2026, 12:00:00 PM",
-        "EndTime": "12/19/2026, 12:00:00 AM"
+        "StartTime": "12/9/2026, 2:00:00 PM",
+        "EndTime": "12/23/2026, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.40085,
-          43.64293
+          -79.39677,
+          43.64357
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Long term construction staging",
-        "Contractor": "CCSL",
-        "PermitType": "Long term construction staging",
-        "Description": "Toronto-TMC: Construction of two commercial hotel towers",
+        "WorkEventType": "Toronto Hydro",
+        "Contractor": "Entera Utility Contractors",
+        "PermitType": "Toronto Hydro",
+        "Description": "Toronto-TMC: Connection of Temp Service at 263 Adelaide ST W",
         "Type": "CONSTRUCTION",
         "maxImpact": "High",
-        "StartTime": "12/1/2026, 12:00:00 PM",
-        "EndTime": "12/31/2026, 10:00:00 PM"
+        "StartTime": "11/9/2026, 2:00:00 PM",
+        "EndTime": "1/1/2027, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39785,
-          43.64763
+          -79.39019,
+          43.64787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WorkEventType": "Toronto Hydro",
+        "Contractor": "Entera Utility Contractors",
+        "PermitType": "Toronto Hydro",
+        "Description": "Toronto-TMC: Crew to pull cable from vault rooms CC4496 to CO-VBU.",
+        "Type": "CONSTRUCTION",
+        "maxImpact": "High",
+        "StartTime": "11/23/2026, 2:00:00 PM",
+        "EndTime": "12/17/2026, 8:00:00 PM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39451,
+          43.64696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WorkEventType": "Toronto Hydro",
+        "Contractor": "Entera Utility Contractors",
+        "PermitType": "Toronto Hydro",
+        "Description": "Toronto-TMC: Crew to pull cable from vault rooms CC4496 to CO-VBU.",
+        "Type": "CONSTRUCTION",
+        "maxImpact": "High",
+        "StartTime": "11/23/2026, 2:00:00 PM",
+        "EndTime": "12/17/2026, 8:00:00 PM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39527,
+          43.6468
         ]
       }
     },
@@ -369,15 +369,15 @@
         "PermitType": "Long term construction staging",
         "Description": "Toronto-TMC: The project at 128 Peter Street is a proposed residential development located at the southwest corner of Peter Street and Richmond Street West in Toronto. The development consists of approximately 370 residential units within a high-rise building. Construction will require occupation of portions of the public right-of-way on both Peter Street and Richmond Street West, including lane reductions and sidewalk management to accommodate staging, excavation, and building construction activities. Pedestrian and cycling connections will be maintained during construction.",
         "Type": "CONSTRUCTION",
-        "maxImpact": "Low",
+        "maxImpact": "High",
         "StartTime": "9/21/2026, 4:00:00 AM",
         "EndTime": "1/1/2030, 4:59:00 AM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39312,
-          43.64804
+          -79.39334,
+          43.64838
         ]
       }
     },
@@ -389,15 +389,15 @@
         "PermitType": "Long term construction staging",
         "Description": "Toronto-TMC: The project at 128 Peter Street is a proposed residential development located at the southwest corner of Peter Street and Richmond Street West in Toronto. The development consists of approximately 370 residential units within a high-rise building. Construction will require occupation of portions of the public right-of-way on both Peter Street and Richmond Street West, including lane reductions and sidewalk management to accommodate staging, excavation, and building construction activities. Pedestrian and cycling connections will be maintained during construction.",
         "Type": "CONSTRUCTION",
-        "maxImpact": "High",
+        "maxImpact": "Low",
         "StartTime": "9/21/2026, 4:00:00 AM",
         "EndTime": "1/1/2030, 4:59:00 AM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39334,
-          43.64838
+          -79.39312,
+          43.64804
         ]
       }
     },
