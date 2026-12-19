@@ -5,59 +5,19 @@
       "type": "Feature",
       "properties": {
         "WorkEventType": "Long term construction staging",
-        "Contractor": "Lanterra 263 Adelaide Developments Ltd.",
+        "Contractor": "CCSL",
         "PermitType": "Long term construction staging",
-        "Description": "Toronto-TMC: Continuous closure of one eastbound lane at 263 Adelaide Street West, and re-routing of sidewalk.",
+        "Description": "Toronto-TMC: Construction of two commercial hotel towers",
         "Type": "CONSTRUCTION",
         "maxImpact": "High",
-        "StartTime": "3/25/2026, 4:00:00 AM",
-        "EndTime": "1/1/2028, 4:59:00 AM"
+        "StartTime": "12/1/2026, 12:00:00 PM",
+        "EndTime": "12/31/2026, 10:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.38931,
-          43.64806
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Telecommunications",
-        "Contractor": "TELECON",
-        "PermitType": "Telecommunications",
-        "Description": "Toronto-TMC: INSTALLING NEW CABLE ON EXISTING BELL CONDUIT AND CLEARING BLOCKAGES",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "Low",
-        "StartTime": "12/9/2026, 2:00:00 PM",
-        "EndTime": "12/23/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.39677,
-          43.64357
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Telecommunications",
-        "Contractor": "Aecon Utilities Inc",
-        "PermitType": "Telecommunications",
-        "Description": "Toronto-TMC: TRENCHING WITH A VAC TO UNDERGROUND PARKING GARAGE , LANES NOT EFFECTED",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "Low",
-        "StartTime": "12/3/2026, 2:00:00 PM",
-        "EndTime": "12/23/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.38356,
-          43.6454
+          -79.39785,
+          43.64763
         ]
       }
     },
@@ -67,137 +27,57 @@
         "WorkEventType": "Toronto Hydro",
         "Contractor": "Entera Utility Contractors",
         "PermitType": "Toronto Hydro",
-        "Description": "Toronto-TMC: Connection of Temp Service at 263 Adelaide ST W",
+        "Description": "Toronto-TMC: REBUILD",
         "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "11/9/2026, 2:00:00 PM",
-        "EndTime": "1/1/2027, 9:00:00 PM"
+        "maxImpact": "Low",
+        "StartTime": "11/18/2026, 12:00:00 PM",
+        "EndTime": "3/31/2027, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39019,
-          43.64787
+          -79.3889,
+          43.64881
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "Hastings Utilities",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: Road closed due to TTC emergency service. Emergency vehicle access is available.",
+        "WorkEventType": "Toronto Hydro",
+        "Contractor": "Powerlineplus",
+        "PermitType": "Toronto Hydro",
+        "Description": "Toronto-TMC: Cable chamber lid replacement",
         "Type": "CONSTRUCTION",
         "maxImpact": "High",
-        "StartTime": "12/18/2026, 1:42:47 PM",
-        "EndTime": "12/18/2026, 9:00:00 PM"
+        "StartTime": "1/4/2027, 2:30:00 PM",
+        "EndTime": "1/8/2027, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.395047,
-          43.645471
+          -79.38148,
+          43.64291
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "Hastings Utilities",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: Road closed due to TTC emergency service. Emergency vehicle access is available.",
+        "WorkEventType": "Toronto Hydro",
+        "Contractor": "Entera Utility Contractors",
+        "PermitType": "Toronto Hydro",
+        "Description": "Toronto-TMC: - The project is Underground Civil Infrastructure project. The project includes Installing ducts and one new cable chamber. - The project will be executed by Entera Utility Contractors under the contract with Toronto Hydro. Cut permit and MX No Conflict Letter have been received. - Location is Wellington St W and Portland St. - Construction notices has been delivered. Residents and businesses are aware of our existence on the site. This is just 1 and a half week of extension to Tor-RD1H2026-704. We are only doing sod restorations. No trench.",
         "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "12/18/2026, 1:42:47 PM",
-        "EndTime": "12/18/2026, 9:00:00 PM"
+        "maxImpact": "Low",
+        "StartTime": "11/5/2026, 12:00:00 PM",
+        "EndTime": "12/23/2026, 9:30:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.397647,
-          43.644955
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "Hastings Utilities",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: Road closed due to TTC emergency service. Emergency vehicle access is available.",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "12/18/2026, 1:42:47 PM",
-        "EndTime": "12/18/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.39851,
-          43.64478
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "Hastings Utilities",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: Road closed due to TTC emergency service. Emergency vehicle access is available.",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "12/18/2026, 1:42:47 PM",
-        "EndTime": "12/18/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.400097,
-          43.644454
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "Hastings Utilities",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: Road closed due to TTC emergency service. Emergency vehicle access is available.",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "12/18/2026, 1:42:47 PM",
-        "EndTime": "12/18/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.39364,
-          43.645763
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "Hastings Utilities",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: Road closed due to TTC emergency service. Emergency vehicle access is available.",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "12/18/2026, 1:42:47 PM",
-        "EndTime": "12/18/2026, 9:00:00 PM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.400827,
-          43.644305
+          -79.39948,
+          43.64301
         ]
       }
     },
@@ -244,60 +124,60 @@
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Toronto Water",
-        "Contractor": "OJCR Construction LTD",
-        "PermitType": "Toronto Water",
-        "Description": "Toronto-TMC: Sewer Rehabilitation",
+        "WorkEventType": "Toronto Hydro",
+        "Contractor": "Entera Utility Contractors",
+        "PermitType": "Toronto Hydro",
+        "Description": "Toronto-TMC: Connection of Temp Service at 263 Adelaide ST W",
         "Type": "CONSTRUCTION",
-        "maxImpact": "Low",
-        "StartTime": "11/16/2026, 12:00:00 PM",
-        "EndTime": "12/19/2026, 12:00:00 AM"
+        "maxImpact": "High",
+        "StartTime": "11/9/2026, 2:00:00 PM",
+        "EndTime": "1/1/2027, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.40085,
-          43.64293
+          -79.39019,
+          43.64787
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Toronto Hydro",
-        "Contractor": "Entera Utility Contractors",
-        "PermitType": "Toronto Hydro",
-        "Description": "Toronto-TMC: REBUILD",
+        "WorkEventType": "Telecommunications",
+        "Contractor": "Aecon Utilities Inc",
+        "PermitType": "Telecommunications",
+        "Description": "Toronto-TMC: TRENCHING WITH A VAC TO UNDERGROUND PARKING GARAGE , LANES NOT EFFECTED",
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
-        "StartTime": "11/18/2026, 12:00:00 PM",
-        "EndTime": "3/31/2027, 9:00:00 PM"
+        "StartTime": "12/3/2026, 2:00:00 PM",
+        "EndTime": "12/23/2026, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.3889,
-          43.64881
+          -79.38356,
+          43.6454
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "WorkEventType": "Toronto Hydro",
-        "Contractor": "Entera Utility Contractors",
-        "PermitType": "Toronto Hydro",
-        "Description": "Toronto-TMC: - The project is Underground Civil Infrastructure project. The project includes Installing ducts and one new cable chamber. - The project will be executed by Entera Utility Contractors under the contract with Toronto Hydro. Cut permit and MX No Conflict Letter have been received. - Location is Wellington St W and Portland St. - Construction notices has been delivered. Residents and businesses are aware of our existence on the site. This is just 1 and a half week of extension to Tor-RD1H2026-704. We are only doing sod restorations. No trench.",
+        "WorkEventType": "Telecommunications",
+        "Contractor": "TELECON",
+        "PermitType": "Telecommunications",
+        "Description": "Toronto-TMC: INSTALLING NEW CABLE ON EXISTING BELL CONDUIT AND CLEARING BLOCKAGES",
         "Type": "CONSTRUCTION",
         "maxImpact": "Low",
-        "StartTime": "11/5/2026, 12:00:00 PM",
-        "EndTime": "12/23/2026, 9:30:00 PM"
+        "StartTime": "12/9/2026, 2:00:00 PM",
+        "EndTime": "12/23/2026, 9:00:00 PM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39948,
-          43.64301
+          -79.39677,
+          43.64357
         ]
       }
     },
@@ -305,39 +185,19 @@
       "type": "Feature",
       "properties": {
         "WorkEventType": "Long term construction staging",
-        "Contractor": "CCSL",
+        "Contractor": "Lanterra 263 Adelaide Developments Ltd.",
         "PermitType": "Long term construction staging",
-        "Description": "Toronto-TMC: Construction of two commercial hotel towers",
+        "Description": "Toronto-TMC: Continuous closure of one eastbound lane at 263 Adelaide Street West, and re-routing of sidewalk.",
         "Type": "CONSTRUCTION",
         "maxImpact": "High",
-        "StartTime": "12/1/2026, 12:00:00 PM",
-        "EndTime": "12/31/2026, 10:00:00 PM"
+        "StartTime": "3/25/2026, 4:00:00 AM",
+        "EndTime": "1/1/2028, 4:59:00 AM"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.39785,
-          43.64763
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "WorkEventType": "Unknown",
-        "Contractor": "City of Toronto",
-        "PermitType": "Unknown",
-        "Description": "Toronto-TMC: To temporarily close the roads for New Year's Eve celebrations.",
-        "Type": "CONSTRUCTION",
-        "maxImpact": "High",
-        "StartTime": "12/31/2026, 5:00:00 AM",
-        "EndTime": "1/1/2027, 6:00:00 AM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.381113,
-          43.64206
+          -79.38931,
+          43.64806
         ]
       }
     },
@@ -358,6 +218,26 @@
         "coordinates": [
           -79.381439,
           43.642826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WorkEventType": "Unknown",
+        "Contractor": "City of Toronto",
+        "PermitType": "Unknown",
+        "Description": "Toronto-TMC: To temporarily close the roads for New Year's Eve celebrations.",
+        "Type": "CONSTRUCTION",
+        "maxImpact": "High",
+        "StartTime": "12/31/2026, 5:00:00 AM",
+        "EndTime": "1/1/2027, 6:00:00 AM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.381113,
+          43.64206
         ]
       }
     },
